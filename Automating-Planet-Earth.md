@@ -9,7 +9,7 @@ fact, measurable observations, sensor networks
 
 
 ## Climate Editing 
-describing idealized or alternate realities, and actionable plans for realizing them beginning from current conditions
+describing idealized or alternate realities for discovering actionable plans to realize them, starting from current conditions
 
 
 ## Predicting Intention and Discovering Where It Inter-Personally Intersects
