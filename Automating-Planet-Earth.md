@@ -1,6 +1,18 @@
 # HOW TO AUTOMATE PLANET EARTH
 computer and internet technology has, for some time already, reached a level of power that suggests ways we can radically change how we perceive and edit our realities.  would you like to optimize measurable qualities of your and other beings' existences?
 
+![](https://raw.githubusercontent.com/automenta/climatenet/master/src/web/netention/icon/need.png)
+![](https://raw.githubusercontent.com/automenta/climatenet/master/src/web/netention/icon/unknown.png)
+![](https://raw.githubusercontent.com/automenta/climatenet/master/src/web/netention/icon/can.png)
+
+
+## Climate Measurement
+fact, measurable observations, sensor networks
+
+
+## Climate Editing 
+describing idealized or alternate realities, and actionable plans for realizing them beginning from current conditions
+
 
 ## Predicting Intention and Discovering Where It Inter-Personally Intersects
 
