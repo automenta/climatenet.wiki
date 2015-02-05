@@ -1,9 +1,7 @@
 # HOW TO AUTOMATE PLANET EARTH
 computer and internet technology has, for some time already, reached a level of power that suggests ways we can radically change how we perceive and edit our realities.  would you like to optimize measurable qualities of your and other beings' existences?
 
-![](https://raw.githubusercontent.com/automenta/climatenet/master/src/web/netention/icon/need.png)
 ![](https://raw.githubusercontent.com/automenta/climatenet/master/src/web/netention/icon/unknown.png)
-![](https://raw.githubusercontent.com/automenta/climatenet/master/src/web/netention/icon/can.png)
 
 
 ## Climate Measurement
@@ -15,6 +13,7 @@ describing idealized or alternate realities, and actionable plans for realizing 
 
 
 ## Predicting Intention and Discovering Where It Inter-Personally Intersects
+![](https://raw.githubusercontent.com/automenta/climatenet/master/src/web/netention/icon/need.png)
 
 Computer activity logging software like GNOME Zeitgeist gathers data in different application contexts, like opening a file or visiting a webpage, etc.  The collected data is stored in a database for the user to browse, search, or some other purpose.
 
@@ -59,3 +58,5 @@ in an advanced use case, a user can use labeled intention events as references f
 of course this connects with Dr. Eliza in several ways.  both intents to solve a problem or find/allow someone to solve it for you would be recognizable. and if a user is aware enough to realize a problem exists, and want to describe it, a special problem form would be 1-click away from popping up, ready to capture it.
 
 all the online services collect more data about their users than they share with their users (if any).  they then try to use this to sell them something (or worse).  in my experience, google's ad network does a terrible job of this - with the amount of data they have on me they could be finding much better ads. maybe they know i am not likely to ever buy anything (as my purchase history must indicate) so they process my profile in some low priority pool that ends up only generating shit ads that just waste my time.  but that is the issue here - people with cash (or predicted to have cash) will get preferential treatment one way or another when a centralized profit-driven entity is involved.  the obvious SOLUTION to this PROBLEM is to end the whole monetized advertisements scam by showing how it amounts to nothing more than a bad joke
+
+![](https://raw.githubusercontent.com/automenta/climatenet/master/src/web/netention/icon/can.png)
